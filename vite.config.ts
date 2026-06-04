@@ -1,0 +1,21 @@
+import { defineConfig, loadEnv } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import { fileURLToPath, URL } from 'node:url'
+
+export default defineConfig(({ command, mode }) => {
+  // 根據目前環境載入環境變數
+  const env = loadEnv(mode, process.cwd(), '')
+  
+  return {
+    plugins: [vue()],
+    
+    // 如果是生產環境（build）就使用儲存庫路徑，否則使用根路徑 '/'
+    base: mode === 'production' ? '/help-paw-tw/' : '/',
+    
+    resolve: {
+      alias: {
+        '@': fileURLToPath(new URL('./src', import.meta.url))
+      }
+    }
+  }
+})
