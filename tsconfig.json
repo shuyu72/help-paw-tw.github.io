@@ -1,5 +1,4 @@
 {
-  "extends": "@vue/tsconfig/config/tsconfig.dom.json",
   "include": [
     "env.d.ts",      // 👈 確保有加在這邊
     "src/**/*", 
@@ -9,7 +8,6 @@
   "compilerOptions": {
     "composite": true,
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
-    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
     }
