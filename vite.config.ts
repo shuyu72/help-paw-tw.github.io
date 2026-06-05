@@ -10,7 +10,7 @@ export default defineConfig(({ command, mode }) => {
     plugins: [vue()],
     
     // 如果是生產環境（build）就使用儲存庫路徑，否則使用根路徑 '/'
-    base: mode === 'production' ? '/help-paw-tw/' : '/',
+    base: mode === 'production' ? '/help-paw-tw.github.io/' : '/',
     
     resolve: {
       alias: {

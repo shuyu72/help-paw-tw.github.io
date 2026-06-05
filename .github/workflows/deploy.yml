@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - main # 👈 如果你的預設分支是 master，請改成 master
+      - master # 👈 如果你的預設分支是 master，請改成 master
 
 permissions:
   contents: write
